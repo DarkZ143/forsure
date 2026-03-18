@@ -1,0 +1,49 @@
+html {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    padding-left: 50px;
+    padding-right: 50px;
+
+}
+
+.navbar {
+    display: flex;
+}
+
+.nav-links {
+    display: flex;
+    gap: 50px;
+    margin-left: auto;
+    align-items: center;
+    text-decoration: none;
+    font-weight: 700;
+
+}
+.links-btn{
+    margin-right: 30px;
+}
+
+
+
+.logo {
+    width: 140px;
+    height: 76px;
+}
+
+.contact-btn {
+    width: 163px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.corp-btn {
+    width: 163px;
+    height: 40px;
+    cursor: pointer;
+    background-color: #F0C500;
+    border:none;
+    border-radius: 4px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

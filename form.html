@@ -1,0 +1,177 @@
+```html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cab Booking</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background: #f5f5f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .container {
+        background: #fff;
+        padding: 30px;
+        width: 420px;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .trip-type {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+      }
+
+      .trip-type label {
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .field label {
+        font-size: 12px;
+        color: #555;
+        margin-bottom: 5px;
+      }
+
+      .field input {
+        border: none;
+        border-bottom: 1px solid #ccc;
+        padding: 8px 0;
+        font-size: 14px;
+        outline: none;
+      }
+
+      .location-box {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+
+      .swap {
+        background: #111;
+        color: yellow;
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+
+      .date-box {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+
+      .divider {
+        width: 1px;
+        height: 40px;
+        background: #ccc;
+        margin: 0 10px;
+      }
+
+      .time-box {
+        margin-bottom: 20px;
+      }
+
+      .time-box input {
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #ccc;
+        padding: 8px 0;
+        outline: none;
+      }
+
+      .search-btn {
+        width: 100%;
+        padding: 12px;
+        background: #ffd600;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .search-btn:hover {
+        background: #ffc400;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Let the Journey Begin</h1>
+
+      <div class="trip-type">
+        <label><input type="radio" name="trip" /> One way</label>
+        <label><input type="radio" name="trip" /> Outstation</label>
+        <label><input type="radio" name="trip" checked /> Roundtrip</label>
+      </div>
+
+      <div class="location-box">
+        <div class="field">
+          <label>Pick up</label>
+          <input type="text" value="Chandigarh" />
+        </div>
+
+        <div class="swap">⇄</div>
+
+        <div class="field">
+          <label>Drop</label>
+          <input type="text" value="New Delhi" />
+        </div>
+      </div>
+
+      <div class="date-box">
+        <div class="field">
+          <label>Pickup Date</label>
+          <input type="text" value="11 Feb'2023" />
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="field">
+          <label>Return Date</label>
+          <input type="text" placeholder="Select date" />
+        </div>
+      </div>
+
+      <div class="time-box">
+        <label>Pickup Time</label>
+        <input type="text" value="18:30 PM" />
+      </div>
+
+      <button class="search-btn">Search Cab →</button>
+    </div>
+  </body>
+</html>
+```
